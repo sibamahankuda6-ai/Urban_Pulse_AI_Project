@@ -76,6 +76,7 @@ class UrbanpulseBackendApplicationTests {
         Assertions.assertTrue(registered.getPassword().startsWith("$2"));
         Assertions.assertTrue(passwordEncoder.matches("Citizen@123", registered.getPassword()));
 
+        
         // Login with new citizen
         User loggedIn = userService.login(uniqueEmail, "Citizen@123");
         Assertions.assertNotNull(loggedIn);
