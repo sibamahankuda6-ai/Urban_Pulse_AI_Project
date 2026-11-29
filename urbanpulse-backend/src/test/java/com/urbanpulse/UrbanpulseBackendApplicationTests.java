@@ -65,6 +65,7 @@ class UrbanpulseBackendApplicationTests {
         citizen.setEmail(uniqueEmail);
         citizen.setPhone("9876543210");
         citizen.setPassword("Citizen@123");
+        
         // Attempt to supply ADMIN role
         citizen.setRole("ADMIN");
 
