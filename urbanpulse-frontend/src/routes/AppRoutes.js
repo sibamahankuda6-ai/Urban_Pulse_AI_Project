@@ -27,6 +27,7 @@ import DepartmentPage from "../pages/DepartmentPage";
 import CitizenReportsPage from "../pages/CitizenReportsPage";
 import TrackingPage from "../pages/TrackingPage";
 
+
 function AppRoutes() {
   return (
     <BrowserRouter>
