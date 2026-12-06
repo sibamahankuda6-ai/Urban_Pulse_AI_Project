@@ -79,6 +79,7 @@ class UrbanpulseBackendApplicationTests {
 
         
         // Login with new citizen
+        
         User loggedIn = userService.login(uniqueEmail, "Citizen@123");
         Assertions.assertNotNull(loggedIn);
         Assertions.assertEquals("USER", loggedIn.getRole());
