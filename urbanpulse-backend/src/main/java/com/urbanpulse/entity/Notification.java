@@ -60,4 +60,5 @@ public class Notification {
     public void setIsRead(Boolean isRead) {
         this.isRead = isRead;
     }
+    
 }
