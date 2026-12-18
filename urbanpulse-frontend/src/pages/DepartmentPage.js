@@ -1,6 +1,7 @@
 import React from "react";
 
 function DepartmentPage() {
+  
   const departments = [
     {
       name: "Roads Department",
