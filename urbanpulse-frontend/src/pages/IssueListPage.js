@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import complaintService from "../services/complaintService";
 
 function IssueListPage() {
+  
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState("");
   const [issues, setIssues] = useState([]);
