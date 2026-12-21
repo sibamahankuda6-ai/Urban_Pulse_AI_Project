@@ -24,6 +24,7 @@ function ContactPage() {
         </p>
       </div>
 
+
       {/* Contact Information */}
 
       <div className="card shadow-lg border-0 mb-4">
