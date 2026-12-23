@@ -6,6 +6,7 @@ function ProtectedRoute({ children, role }) {
   const token = localStorage.getItem("token");
   const userRole = (localStorage.getItem("role") || "").toLowerCase();
 
+  
   // If not authenticated or no token, redirect to login
   if (!isLoggedIn || !token) {
     return <Navigate to="/login" replace />;
