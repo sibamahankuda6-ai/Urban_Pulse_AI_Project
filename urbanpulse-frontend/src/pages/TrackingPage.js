@@ -23,7 +23,8 @@ function TrackingPage() {
       if (data) {
         setComplaint(data);
         setError("");
-      } else {
+      }
+      else {
         setComplaint(null);
         setError("Complaint Not Found");
       }
