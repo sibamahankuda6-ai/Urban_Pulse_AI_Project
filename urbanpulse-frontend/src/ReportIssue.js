@@ -38,6 +38,7 @@ function ReportIssue() {
         </div>
 
         <br />
+              
 
         <div>
           <label>Location:</label>
